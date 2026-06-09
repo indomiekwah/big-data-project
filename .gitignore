@@ -1,0 +1,25 @@
+# === DATASETS (Wajib di-ignore karena melebihi limit 100MB GitHub) ===
+raw data/tweets_raw.csv
+raw data/tweets_with_header.csv
+
+# Opsional: Jika tweets_sample_10k.csv ukurannya kecil (<10MB), 
+# Anda boleh menghapus baris di bawah ini agar orang lain punya contoh data untuk dicoba.
+raw data/tweets_sample_10k.csv
+
+# === ARTIFACTS / OUTPUT ===
+# Folder hasil ekspor query tidak perlu masuk Git karena bisa di-generate ulang
+result/
+
+# === PYTHON AUTOMATION ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# === SYSTEM & IDE ===
+.vscode/
+.DS_Store
+Thumbs.db
